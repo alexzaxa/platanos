@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ο ΠΛΑΤΑΝΟΣ — 3 Website Packages</title>
+  <link rel="icon" href="assets/favicon.svg" />
+  <style>
+    :root { --bg:#0d121b; --panel:#171d27; --panel2:#102a36; --cyan:#52d9ef; --mint:#43e0b4; --text:#f6f8fb; --muted:#b9c5d3; --line:rgba(82,217,239,.38); --gold:#f3d36b; }
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at top left,#11283a,transparent 38%),var(--bg);color:var(--text);min-height:100vh;padding:34px} 
+    .wrap{max-width:1180px;margin:auto} .hero{display:flex;gap:22px;align-items:center;justify-content:space-between;margin-bottom:26px;flex-wrap:wrap} .brand{display:flex;gap:14px;align-items:center} .brand img{width:64px;height:64px;border-radius:18px;box-shadow:0 15px 40px #0006} h1{font-size:clamp(30px,5vw,58px);line-height:1;margin:0} .hero p{color:var(--muted);max-width:720px;font-size:18px;line-height:1.6} .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px} .card{position:relative;min-height:540px;background:linear-gradient(180deg,var(--panel),#111722);border:1px solid rgba(255,255,255,.13);border-radius:28px;padding:24px;box-shadow:0 24px 70px #0006;overflow:hidden} .card:before{content:"";position:absolute;inset:-1px;border-radius:28px;padding:1px;background:linear-gradient(130deg,var(--cyan),transparent 45%,var(--mint));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.6;pointer-events:none} .featured{background:linear-gradient(180deg,#0d2c3a,#111722);transform:translateY(-6px)} .badge{display:inline-flex;padding:10px 14px;border-radius:99px;background:linear-gradient(120deg,var(--cyan),var(--mint));color:#031016;font-weight:900;font-size:13px;letter-spacing:.2px} .rec{position:absolute;right:16px;top:14px;background:var(--gold);color:#201400;font-weight:900;padding:10px 14px;border-radius:14px} h2{font-size:27px;margin:24px 0 10px} h3{font-size:18px;margin:0 0 20px} p{color:var(--muted);line-height:1.65} ul{padding:0;margin:25px 0;list-style:none;display:grid;gap:14px} li{color:#dfe7f0} li:before{content:"✓";color:var(--mint);font-weight:900;margin-right:10px} a.btn{display:flex;align-items:center;justify-content:center;margin-top:30px;width:100%;padding:16px 22px;border-radius:999px;text-decoration:none;font-weight:950;color:#061016;background:linear-gradient(120deg,var(--cyan),var(--mint));box-shadow:0 15px 38px rgba(67,224,180,.22)} .card:not(.featured) a.btn{background:#242b35;color:#fff;border:1px solid #3a424d;box-shadow:none} .facts{margin:26px 0 0;padding:18px 20px;border:1px solid rgba(255,255,255,.12);border-radius:20px;background:#ffffff08;color:var(--muted)} .facts strong{color:#fff} @media(max-width:900px){body{padding:18px}.cards{grid-template-columns:1fr}.featured{transform:none}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="brand"><img src="assets/logo-platanos.svg" alt="Ο ΠΛΑΤΑΝΟΣ logo concept"><div><h1>Ο ΠΛΑΤΑΝΟΣ</h1><p>3 έτοιμα website previews για να δείξεις στον πελάτη: Starter, Business και Premium Redesign.</p></div></div>
+    </section>
+    <section class="cards" aria-label="Website packages">
+      <article class="card"><span class="badge">Starter Website</span><h2>Τιμή: 99€</h2><h3>Ιδανικό για απλή παρουσίαση</h3><p>Γρήγορη, καθαρή one-page παρουσία για να υπάρχει το μαγαζί online με χάρτη και βασικές πληροφορίες.</p><ul><li>One-page website</li><li>Mobile-first σχεδιασμός</li><li>Google Maps section</li><li>Gallery preview</li><li>Basic SEO setup</li></ul><a class="btn" href="starter-website/index.html">Δες Starter Website</a></article>
+      <article class="card featured"><span class="badge">Business Website</span><span class="rec">Προτείνεται</span><h2>Τιμή: 199€</h2><h3>Ολοκληρωμένη εικόνα για το μαγαζί</h3><p>Πιο γεμάτο site με ενότητες για μενού, γκαλερί, εμπειρία, φόρμα ενδιαφέροντος και καλύτερο conversion.</p><ul><li>Πολλαπλές ενότητες</li><li>Gallery / προϊόντα / υπηρεσίες</li><li>Contact form</li><li>Google Maps & social links</li><li>Δομή για Instagram / Maps traffic</li></ul><a class="btn" href="business-website/index.html">Δες Business Website</a></article>
+      <article class="card"><span class="badge">Premium Redesign</span><h2>Τιμή: 349€</h2><h3>Premium αποτέλεσμα με animation</h3><p>Πιο δυνατή αισθητική, rolling gallery, reveal animations, sticky CTA και πιο premium εμπειρία για κινητό.</p><ul><li>Premium αισθητική</li><li>Rolling animations</li><li>Βελτιωμένη mobile εμπειρία</li><li>Πιο δυνατά CTA sections</li><li>Hosting guidance</li></ul><a class="btn" href="premium-redesign/index.html">Δες Premium Redesign</a></article>
+    </section>
+    <section class="facts"><strong>Verified from Maps:</strong> όνομα “Ο ΠΛΑΤΑΝΟΣ”, coordinates 38.3316812,23.7342304. Δεν μπήκαν ψεύτικες ώρες/τηλέφωνο/τιμές — υπάρχουν σημεία για να τα συμπληρώσεις μόλις τα επιβεβαιώσεις.</section>
+  </main>
+</body>
+</html>

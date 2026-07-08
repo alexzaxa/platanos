@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-label="Ο ΠΛΑΤΑΝΟΣ logo concept">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#234225"/><stop offset="1" stop-color="#0d1c16"/></linearGradient>
+    <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#f5c76c"/><stop offset="1" stop-color="#b37a2c"/></linearGradient>
+  </defs>
+  <rect width="900" height="900" rx="160" fill="url(#bg)"/>
+  <circle cx="450" cy="450" r="330" fill="none" stroke="url(#gold)" stroke-width="22"/>
+  <path d="M450 195c-68 78-89 153-63 226-75-23-141-3-199 60 87 25 161 19 221-17-30 83-13 157 51 222 53-77 70-151 51-222 61 36 136 42 221 17-58-63-124-83-199-60 27-73 5-148-63-226z" fill="#75a86e" stroke="#d7b56b" stroke-width="10"/>
+  <text x="450" y="615" text-anchor="middle" font-family="Georgia, serif" font-size="74" fill="#fff2cf" font-weight="700">Ο ΠΛΑΤΑΝΟΣ</text>
+  <text x="450" y="680" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#d7b56b" letter-spacing="5">TAVERNA • CAFE</text>
+</svg>
